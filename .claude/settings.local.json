@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(npm install *)",
+      "Bash(npm test *)",
+      "Bash(npm run *)",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(npx vitest *)",
+      "Bash(npx tsc *)",
+      "WebSearch",
+      "WebFetch(domain:ai.google.dev)",
+      "WebFetch(domain:elevenlabs.io)",
+      "WebFetch(domain:help.elevenlabs.io)",
+      "Bash(xargs cat *)",
+      "Bash(ffprobe -v quiet -print_format json -show_streams -show_format \"/Users/anushkamukherjee/Downloads/trial ad/director-v3-export \\(2\\).mp4\")",
+      "Bash(xargs ls)",
+      "Bash(pkill -f \"vite\")",
+      "Bash(npx vite *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5174/)",
+      "Bash(python3 -c ' *)",
+      "Bash(ls -la \"/Users/anushkamukherjee/.claude/projects/-Users-anushkamukherjee-Downloads-Duster-2-0/\" && echo \"---\" && ls -la \"/Users/anushkamukherjee/Downloads/drive_backup/IELTS speaking new format/ad2/\" 2>/dev/null | head -10)"
+    ]
+  }
+}
